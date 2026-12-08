@@ -1,0 +1,4 @@
+commit: 8baef2b3e0b64b150234a8778eacb4876f573192
+branch: feat/o6-drift-detection
+distribution: 0.1.0
+platform: linux-x86_64
