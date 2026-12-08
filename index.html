@@ -24,15 +24,10 @@
 
 <h2>Install</h2>
 <p>User-level install (default location <code>~/.local/share/ontology</code>):</p>
-<pre><code>curl -fsSL https://wayhomeke.github.io/ontology-dist/releases/0.1.0/linux-x86_64/install.sh \
-  | ONTOLOGY_MANIFEST_URL=https://wayhomeke.github.io/ontology-dist/releases/0.1.0/linux-x86_64/manifest.json \
-    bash</code></pre>
+<pre><code>curl -fsSL https://ontology.fatehome.net/releases/0.1.0/linux-x86_64/install.sh | bash</code></pre>
 
 <p>Project-level install into <code>./.ontology/runtime</code>:</p>
-<pre><code>curl -fsSL https://wayhomeke.github.io/ontology-dist/releases/0.1.0/linux-x86_64/install.sh \
-  | ONTOLOGY=./ \
-    ONTOLOGY_MANIFEST_URL=https://wayhomeke.github.io/ontology-dist/releases/0.1.0/linux-x86_64/manifest.json \
-    bash</code></pre>
+<pre><code>curl -fsSL https://ontology.fatehome.net/releases/0.1.0/linux-x86_64/install.sh | ONTOLOGY=./ bash</code></pre>
 
 <p>Set <code>ONTOLOGY_OUTPUT=json</code> for the machine-readable result.</p>
 </body>

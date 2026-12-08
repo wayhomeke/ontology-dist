@@ -365,9 +365,9 @@ fi
 # Python controller hash pins the file that is executed by the managed Python.
 BOOTSTRAP_UV_VERSION="0.10.9"
 BOOTSTRAP_PYTHON_VERSION="3.12.13"
-BOOTSTRAP_CONTROLLER_URL="https://wayhomeke.github.io/ontology-dist/releases/0.1.0/linux-x86_64/bootstrap.py"
+BOOTSTRAP_CONTROLLER_URL="https://ontology.fatehome.net/releases/0.1.0/linux-x86_64/bootstrap.py"
 BOOTSTRAP_CONTROLLER_SHA256="9440037986b91c07cfca4601e5277799af9568b67ee88a909aab3b68b0147de6"
-BOOTSTRAP_UV_LINUX_X86_64_URL="https://wayhomeke.github.io/ontology-dist/releases/0.1.0/linux-x86_64/uv.tar.gz"
+BOOTSTRAP_UV_LINUX_X86_64_URL="https://ontology.fatehome.net/releases/0.1.0/linux-x86_64/uv.tar.gz"
 BOOTSTRAP_UV_LINUX_X86_64_SHA256="20d79708222611fa540b5c9ed84f352bcd3937740e51aacc0f8b15b271c57594"
 BOOTSTRAP_UV_LINUX_X86_64_BINARY_SHA256="8f8aa2a27b00bf3b35880b2e943bb8fd58714abe0981f8467b90e75faab41131"
 BOOTSTRAP_UV_DARWIN_ARM64_URL="https://github.com/astral-sh/uv/releases/download/0.10.9/uv-aarch64-apple-darwin.tar.gz"
