@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ontology runtime distribution</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 52rem; margin: 3rem auto; padding: 0 1rem; line-height: 1.6; color: #222; }
+  pre { background: #f4f4f4; padding: 1rem; overflow-x: auto; border-radius: 6px; }
+  code { font-family: ui-monospace, monospace; }
+  table { border-collapse: collapse; }
+  td, th { border: 1px solid #ddd; padding: .35rem .7rem; text-align: left; }
+</style>
+</head>
+<body>
+<h1>Ontology runtime distribution</h1>
+<p>Static distribution bundles for the ontology runtime installer.</p>
+
+<h2>Supported platform</h2>
+<table>
+  <tr><th>Platform</th><th>Minimum</th></tr>
+  <tr><td>linux-x86_64</td><td>glibc 2.27</td></tr>
+</table>
+
+<h2>Install</h2>
+<p>User-level install (default location <code>~/.local/share/ontology</code>):</p>
+<pre><code>curl -fsSL https://wayhomeke.github.io/ontology-dist/releases/0.1.0/linux-x86_64/install.sh \
+  | ONTOLOGY_MANIFEST_URL=https://wayhomeke.github.io/ontology-dist/releases/0.1.0/linux-x86_64/manifest.json \
+    bash</code></pre>
+
+<p>Project-level install into <code>./.ontology/runtime</code>:</p>
+<pre><code>curl -fsSL https://wayhomeke.github.io/ontology-dist/releases/0.1.0/linux-x86_64/install.sh \
+  | ONTOLOGY=./ \
+    ONTOLOGY_MANIFEST_URL=https://wayhomeke.github.io/ontology-dist/releases/0.1.0/linux-x86_64/manifest.json \
+    bash</code></pre>
+
+<p>Set <code>ONTOLOGY_OUTPUT=json</code> for the machine-readable result.</p>
+</body>
+</html>

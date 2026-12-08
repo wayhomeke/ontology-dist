@@ -1,0 +1,25 @@
+{
+  "distributionVersion": "0.1.0",
+  "formatVersion": 1,
+  "platforms": {
+    "linux-x86_64": {
+      "minimumSystem": {
+        "glibc": "2.27"
+      },
+      "requirementsLock": {
+        "sha256": "46990e66726cfa897b2636c9ef586ab87d18044b9bbaa5259a6b2930c4946fab",
+        "url": "https://wayhomeke.github.io/ontology-dist/releases/0.1.0/linux-x86_64/requirements.lock"
+      },
+      "uvArchive": {
+        "sha256": "20d79708222611fa540b5c9ed84f352bcd3937740e51aacc0f8b15b271c57594",
+        "url": "https://wayhomeke.github.io/ontology-dist/releases/0.1.0/linux-x86_64/uv.tar.gz"
+      },
+      "wheelhouse": {
+        "sha256": "588101042a8c5379386fe19b84ced9151c55b5cc9810fee50a182d8c70b099f9",
+        "url": "https://wayhomeke.github.io/ontology-dist/releases/0.1.0/linux-x86_64/wheelhouse.tar.gz"
+      }
+    }
+  },
+  "pythonVersion": "3.12.13",
+  "uvVersion": "0.10.9"
+}

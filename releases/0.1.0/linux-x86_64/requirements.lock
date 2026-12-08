@@ -1,0 +1,7 @@
+kuzu==0.11.3 --hash=sha256:1bb3b833ca2d1d919423cb3e0150592c2587562ab85259277f622e6f06e0b487
+ontology-graph==0.1.0 --hash=sha256:9d034cc1abf76924bf698ceab6498e6a7ffe89013b8b31bae523c4e472879b18
+tree-sitter==0.25.2 --hash=sha256:b43a9e4c89d4d0839de27cd4d6902d33396de700e9ff4c5ab7631f277a85ead9
+tree-sitter-c-sharp==0.24.0 --hash=sha256:5444b514a8f5fd13b3a9c475212609f426d07366acffa701c975a81600d4d945
+tree-sitter-embedded-template==0.25.0 --hash=sha256:a7c88c3dd8b94b3c9efe8ae071ff6b1b936a27ac5f6e651845c3b9631fa4c1c2
+tree-sitter-language-pack==0.13.0 --hash=sha256:0d4f261fce387ae040dae7e4d1c1aca63d84c88320afcc0961c123bec0be8377
+tree-sitter-yaml==0.7.2 --hash=sha256:f1a5c60c98b6c4c037aae023569f020d0c489fad8dc26fdfd5510363c9c29a41
